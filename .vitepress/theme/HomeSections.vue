@@ -79,7 +79,7 @@ const steps = [
         </a>
         <p class="et-cta-selfhost">
           Du kennst dich mit IT aus? Dann kannst du Eintrittli auch
-          <a href="https://github.com/weborb-ch/eintrittli" target="_blank" rel="noreferrer">selbst hosten</a>.
+          <a href="https://github.com/MilzInformatik/eintrittli" target="_blank" rel="noreferrer">selbst hosten</a>.
         </p>
       </div>
     </div>

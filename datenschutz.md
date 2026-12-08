@@ -49,7 +49,7 @@ Wenn Sie uns per E-Mail kontaktieren, bearbeiten wir Ihre Angaben (E-Mail-Adress
 
 ## Links zu externen Websites
 
-Diese Website enthält Links zu externen Websites, insbesondere zur Demo-Installation unter [demo.eintrittli.ch](https://demo.eintrittli.ch) und zum [GitHub-Repository](https://github.com/weborb-ch/eintrittli). Für diese Websites gelten eigene Datenschutzbestimmungen. Bitte beachten Sie insbesondere, dass in der Demo-Installation eingegebene Daten dort gespeichert werden und die Demo nur mit Testdaten verwendet werden sollte.
+Diese Website enthält Links zu externen Websites, insbesondere zur Demo-Installation unter [demo.eintrittli.ch](https://demo.eintrittli.ch) und zum [GitHub-Repository](https://github.com/MilzInformatik/eintrittli). Für diese Websites gelten eigene Datenschutzbestimmungen. Bitte beachten Sie insbesondere, dass in der Demo-Installation eingegebene Daten dort gespeichert werden und die Demo nur mit Testdaten verwendet werden sollte.
 
 ## Ihre Rechte
 

@@ -39,7 +39,7 @@ Verweise und Links auf Websites Dritter liegen ausserhalb unseres Verantwortungs
 
 Die Urheber- und alle anderen Rechte an Inhalten, Bildern, Fotos oder anderen Dateien auf dieser Website gehören ausschliesslich Milz Informatik oder den speziell genannten Rechteinhabern. Für die Reproduktion jeglicher Elemente ist die schriftliche Zustimmung der Urheberrechtsträger im Voraus einzuholen.
 
-Die Software Eintrittli selbst ist Open Source und wird unter der [MIT-Lizenz](https://github.com/weborb-ch/eintrittli/blob/main/LICENSE) veröffentlicht. Die Lizenzbedingungen sind im [GitHub-Repository](https://github.com/weborb-ch/eintrittli) einsehbar.
+Die Software Eintrittli selbst ist Open Source und wird unter der [MIT-Lizenz](https://github.com/MilzInformatik/eintrittli/blob/main/LICENSE) veröffentlicht. Die Lizenzbedingungen sind im [GitHub-Repository](https://github.com/MilzInformatik/eintrittli) einsehbar.
 
 ## Datenschutz
 

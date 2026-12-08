@@ -32,7 +32,7 @@ This website (eintrittli.ch) explains the product, points to the live demo, and 
 - A typical flow has four steps: create a form, create an event (pick the form and set the registration window, which generates a QR code automatically), participants register (one submission can hold several registrations, each with its own confirmation code), and the organiser reviews registrations in the dashboard and exports CSV for Excel, Google Sheets or other tools.
 - QR codes go wherever the organiser puts them: on printed notices, at the venue entrance, or in newsletters and chat groups.
 - The live demo runs at https://demo.eintrittli.ch. Data entered there is stored, so it should only be used with test data.
-- Source code and self-hosting instructions: https://github.com/weborb-ch/eintrittli.
+- Source code and self-hosting instructions: https://github.com/MilzInformatik/eintrittli.
 
 ## Capabilities and Constraints
 
@@ -49,7 +49,6 @@ Website constraints:
 - No cookies, no analytics, no tracking or advertising services. Fonts and all other resources are self-hosted: no Google Fonts and no CDNs. The privacy policy (`datenschutz.md`) promises this, so any new dependency has to keep that promise.
 - Contact is by e-mail only (jannis@eintrittli.ch). The site has no contact form and no backend.
 - Language: German, `de-CH`, with Swiss spelling (ss, never ß).
-- The footer's "© 2026 WebOrb" is a leftover and should read Milz Informatik. WebOrb survives only in the GitHub organisation name in repository URLs.
 
 Undecided:
 - No commercial model is published. Jannis offers hosting to anyone who asks, but there is no pricing page or published package, and none should be invented.

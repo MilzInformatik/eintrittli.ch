@@ -34,12 +34,12 @@ export default defineConfig({
     sidebar: [],
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/weborb-ch/eintrittli' }
+      { icon: 'github', link: 'https://github.com/MilzInformatik/eintrittli' }
     ],
 
     footer: {
       message: `Open Source unter MIT Lizenz · <a href="${base}impressum">Impressum</a> · <a href="${base}datenschutz">Datenschutz</a>`,
-      copyright: '© 2026 WebOrb'
+      copyright: '© 2026 Milz Informatik'
     }
   }
 })
