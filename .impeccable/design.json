@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T13:48:06+00:00",
+  "title": "Design System: Eintrittli",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Counter Grey",
+        "canonical": "oklch(96.0% 0.008 253.9)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#202224",
+          "#383B3D",
+          "#535559",
+          "#777B7F",
+          "#A2A5A8",
+          "#CFD1D4",
+          "#EDEFF1"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card Stock",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#222222",
+          "#3A3A3A",
+          "#555555",
+          "#7A7A7A",
+          "#A4A4A4",
+          "#D1D1D1",
+          "#EEEEEE"
+        ]
+      },
+      "paper-tint": {
+        "role": "neutral",
+        "displayName": "Paper Tint",
+        "canonical": "oklch(97.8% 0.005 258.3)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#212223",
+          "#393B3C",
+          "#545557",
+          "#797A7D",
+          "#A3A5A7",
+          "#D0D1D2",
+          "#EEEEF0"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(20.4% 0.033 260.3)",
+        "tonalRamp": [
+          "#080B11",
+          "#1C222B",
+          "#333B47",
+          "#4C5665",
+          "#707B8E",
+          "#9CA5B5",
+          "#CAD1DD",
+          "#E9EFF8"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink Second",
+        "canonical": "oklch(44.1% 0.042 256.4)",
+        "tonalRamp": [
+          "#070B12",
+          "#1A222D",
+          "#313B4A",
+          "#495669",
+          "#6B7C92",
+          "#98A6B9",
+          "#C8D2E0",
+          "#E7EFFA"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(91.3% 0.014 254.6)",
+        "tonalRamp": [
+          "#090B0E",
+          "#1F2226",
+          "#373B40",
+          "#51565C",
+          "#757B83",
+          "#A0A5AB",
+          "#CDD1D6",
+          "#ECEFF2"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "oklch(77.2% 0.028 255.1)",
+        "tonalRamp": [
+          "#080B10",
+          "#1D2229",
+          "#343B45",
+          "#4C5663",
+          "#707B8B",
+          "#9CA6B2",
+          "#CAD2DB",
+          "#E9EFF7"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "Ticket Print Blue",
+        "canonical": "oklch(51.4% 0.170 257.9)",
+        "tonalRamp": [
+          "#000828",
+          "#001F4E",
+          "#073777",
+          "#1752A4",
+          "#3578D8",
+          "#71A6F4",
+          "#ABD3FF",
+          "#D1F1FF"
+        ]
+      },
+      "blue-stub": {
+        "role": "primary",
+        "displayName": "Stub Blue",
+        "canonical": "oklch(55.1% 0.171 256.7)",
+        "tonalRamp": [
+          "#000828",
+          "#001F4E",
+          "#013878",
+          "#0F52A4",
+          "#2F79D9",
+          "#6EA6F4",
+          "#A9D4FF",
+          "#D0F1FF"
+        ]
+      },
+      "blue-stub-hover": {
+        "role": "primary",
+        "displayName": "Stub Pressed Blue",
+        "canonical": "oklch(52.3% 0.164 256.9)",
+        "tonalRamp": [
+          "#000827",
+          "#001F4D",
+          "#063875",
+          "#1553A1",
+          "#3479D5",
+          "#71A6F1",
+          "#ABD4FF",
+          "#D2F1FF"
+        ]
+      },
+      "blue-deep": {
+        "role": "primary",
+        "displayName": "Deep Ticket Blue",
+        "canonical": "oklch(36.8% 0.130 259.2)",
+        "tonalRamp": [
+          "#010A21",
+          "#092044",
+          "#1B396A",
+          "#2D5492",
+          "#4B7AC3",
+          "#80A6E2",
+          "#B5D3FF",
+          "#D9F0FF"
+        ]
+      },
+      "blue-brand": {
+        "role": "primary",
+        "displayName": "Logo Blue",
+        "canonical": "oklch(60.0% 0.186 256.7)",
+        "tonalRamp": [
+          "#00072B",
+          "#001E52",
+          "#00377D",
+          "#0051AB",
+          "#2577E1",
+          "#68A6FB",
+          "#A6D4FF",
+          "#CDF1FF"
+        ]
+      },
+      "perforation": {
+        "role": "neutral",
+        "displayName": "Perforation",
+        "canonical": "rgba(14, 23, 38, 0.32)",
+        "note": "On blue coupons the perforation is rgba(255, 255, 255, 0.72)."
+      },
+      "on-blue": {
+        "role": "neutral",
+        "displayName": "White on Blue",
+        "canonical": "#FFFFFF"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero ticket headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Headline of a secondary blue ticket (contact, 404) and the legal page h1."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Section titles set on the ground above a ticket or strip."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Coupon titles in a strip; stub titles at 1.25rem."
+      },
+      "title-sm": {
+        "displayName": "Title Sm",
+        "purpose": "Feature names and stub headings inside white tickets."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Copy on blue tickets."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text, Ink Second inside coupons."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Header nav links."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Button labels."
+      },
+      "mono-numeral": {
+        "displayName": "Mono Numeral",
+        "purpose": "Step numbers and the 404 code. Martian Mono only for printed matter."
+      },
+      "mono-label": {
+        "displayName": "Mono Label",
+        "purpose": "Stub serial and stamp text, uppercase."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The only easing curve: hover colour changes, arrow nudge, stamp."
+      },
+      {
+        "name": "hover-colour",
+        "value": "0.2s",
+        "purpose": "Background, border, colour and underline transitions on buttons and links (0.25s on the hero stub)."
+      },
+      {
+        "name": "arrow-nudge",
+        "value": "translateX(3px) over 0.25s",
+        "purpose": "Trailing arrow icon on hover of its link."
+      },
+      {
+        "name": "stamp-settle",
+        "value": "0.55s ease-out, 0.5s delay; from rotate(-14deg) scale(1.7) blur(2px) to rotate(-8deg) scale(1)",
+        "purpose": "The one authored moment, once after load; static under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "strip-narrow",
+        "value": "1080px"
+      },
+      {
+        "name": "stack",
+        "value": "860px"
+      },
+      {
+        "name": "nav-collapse",
+        "value": "720px"
+      }
+    ],
+    "focus": {
+      "value": "3px solid var(--focus); outline-offset: 3px",
+      "purpose": "Ink on light coupons, white on blue tickets."
+    },
+    "perforation": {
+      "dash": "2px wide, 7px on / 6px off",
+      "notch": "12px radius, ground colour",
+      "inset": "notch + 6px",
+      "colorLight": "rgba(14, 23, 38, 0.32)",
+      "colorOnBlue": "rgba(255, 255, 255, 0.72)"
+    },
+    "guilloche": "Two tiled SVG wave strokes in white at 7% and 5% opacity (88x14 and 104x14) over Ticket Print Blue; blue tickets only."
+  },
+  "components": [
+    {
+      "name": "Light Button",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Primary action on a blue ticket: white stock, Deep Ticket Blue label.",
+      "html": "<div class=\"ds-on-blue\"><a class=\"ds-btn ds-btn-light\" href=\"#\">Demo ausprobieren <svg viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><path d=\"M4 10h11m0 0-4-4m4 4-4 4\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div>",
+      "css": ":host, :root { --ground:#EEF2F7; --card:#FFFFFF; --paper-tint:#F6F8FB; --ink:#0E1726; --ink-2:#44546A; --line:#DCE3EC; --blue:#1A63C6; --blue-stub:#1F6FD3; --blue-stub-hover:#1C67C6; --blue-deep:#0B3B82; --on-blue:#FFFFFF; --radius:16px; --notch:12px; --ease-out:cubic-bezier(0.16, 1, 0.3, 1); --font-sans:'Mona Sans', ui-sans-serif, system-ui, sans-serif; --font-mono:'Martian Mono', ui-monospace, Menlo, monospace; } .ds-on-blue { display:inline-flex; gap:12px; padding:32px; border-radius:16px; background:#1A63C6; } .ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:52px; padding:0 24px; border:2px solid transparent; border-radius:10px; font-family:var(--font-sans); font-size:1rem; font-weight:650; line-height:1.2; text-decoration:none; white-space:nowrap; cursor:pointer; transition:background-color .2s var(--ease-out), border-color .2s var(--ease-out), color .2s var(--ease-out); } .ds-btn:focus-visible { outline:3px solid #fff; outline-offset:3px; } .ds-btn svg { width:18px; height:18px; transition:transform .25s var(--ease-out); } .ds-btn:hover svg { transform:translateX(3px); } .ds-btn-light { background:#fff; color:var(--blue-deep); } .ds-btn-light:hover { background:#E3EEFD; }"
+    },
+    {
+      "name": "Outline Light Button",
+      "kind": "button",
+      "refersTo": "button-outline-light",
+      "description": "Secondary action beside the Light button on a blue ticket.",
+      "html": "<div class=\"ds-on-blue\"><a class=\"ds-btn ds-btn-outline-light\" href=\"#\">Schreib mir</a></div>",
+      "css": ":host, :root { --ground:#EEF2F7; --card:#FFFFFF; --paper-tint:#F6F8FB; --ink:#0E1726; --ink-2:#44546A; --line:#DCE3EC; --blue:#1A63C6; --blue-stub:#1F6FD3; --blue-stub-hover:#1C67C6; --blue-deep:#0B3B82; --on-blue:#FFFFFF; --radius:16px; --notch:12px; --ease-out:cubic-bezier(0.16, 1, 0.3, 1); --font-sans:'Mona Sans', ui-sans-serif, system-ui, sans-serif; --font-mono:'Martian Mono', ui-monospace, Menlo, monospace; } .ds-on-blue { display:inline-flex; gap:12px; padding:32px; border-radius:16px; background:#1A63C6; } .ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:52px; padding:0 24px; border:2px solid transparent; border-radius:10px; font-family:var(--font-sans); font-size:1rem; font-weight:650; line-height:1.2; text-decoration:none; white-space:nowrap; cursor:pointer; transition:background-color .2s var(--ease-out), border-color .2s var(--ease-out), color .2s var(--ease-out); } .ds-btn:focus-visible { outline:3px solid #fff; outline-offset:3px; } .ds-btn svg { width:18px; height:18px; transition:transform .25s var(--ease-out); } .ds-btn:hover svg { transform:translateX(3px); } .ds-btn-outline-light { border-color:rgba(255,255,255,.85); color:#fff; } .ds-btn-outline-light:hover { border-color:#fff; background:rgba(255,255,255,.12); }"
+    },
+    {
+      "name": "Blue Button",
+      "kind": "button",
+      "refersTo": "button-blue",
+      "description": "Action on the light ground; used small for the header Demo button.",
+      "html": "<div style=\"padding:24px;background:#EEF2F7;display:flex;gap:12px\"><a class=\"ds-btn ds-btn-blue\" href=\"#\">Demo ausprobieren</a><a class=\"ds-btn ds-btn-blue ds-btn-small\" href=\"#\">Demo</a></div>",
+      "css": ":host, :root { --ground:#EEF2F7; --card:#FFFFFF; --paper-tint:#F6F8FB; --ink:#0E1726; --ink-2:#44546A; --line:#DCE3EC; --blue:#1A63C6; --blue-stub:#1F6FD3; --blue-stub-hover:#1C67C6; --blue-deep:#0B3B82; --on-blue:#FFFFFF; --radius:16px; --notch:12px; --ease-out:cubic-bezier(0.16, 1, 0.3, 1); --font-sans:'Mona Sans', ui-sans-serif, system-ui, sans-serif; --font-mono:'Martian Mono', ui-monospace, Menlo, monospace; } .ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:52px; padding:0 24px; border:2px solid transparent; border-radius:10px; font-family:var(--font-sans); font-size:1rem; font-weight:650; line-height:1.2; text-decoration:none; white-space:nowrap; cursor:pointer; transition:background-color .2s var(--ease-out), border-color .2s var(--ease-out), color .2s var(--ease-out); } .ds-btn:focus-visible { outline:3px solid var(--ink); outline-offset:3px; } .ds-btn svg { width:18px; height:18px; transition:transform .25s var(--ease-out); } .ds-btn:hover svg { transform:translateX(3px); } .ds-btn-blue { background:var(--blue); color:#fff; } .ds-btn-blue:hover { background:var(--blue-deep); } .ds-btn-small { min-height:40px; padding:0 16px; font-size:.9375rem; }"
+    },
+    {
+      "name": "Site Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Header on the ground: brand lockup, label links with white hover fill, small blue Demo button.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-brand\" href=\"#\"><span class=\"ds-logo\"></span><span class=\"ds-brand-text\"><span class=\"ds-brand-name\">Eintrittli</span><span class=\"ds-brand-by\">von Milz Informatik</span></span></a><nav class=\"ds-nav\"><a class=\"ds-nav-link\" href=\"#\">Ablauf</a><a class=\"ds-nav-link\" href=\"#\">Funktionen</a><a class=\"ds-nav-link\" href=\"#\">Kontakt</a><a class=\"ds-nav-demo\" href=\"#\">Demo</a></nav></header>",
+      "css": ":host, :root { --ground:#EEF2F7; --card:#FFFFFF; --paper-tint:#F6F8FB; --ink:#0E1726; --ink-2:#44546A; --line:#DCE3EC; --blue:#1A63C6; --blue-stub:#1F6FD3; --blue-stub-hover:#1C67C6; --blue-deep:#0B3B82; --on-blue:#FFFFFF; --radius:16px; --notch:12px; --ease-out:cubic-bezier(0.16, 1, 0.3, 1); --font-sans:'Mona Sans', ui-sans-serif, system-ui, sans-serif; --font-mono:'Martian Mono', ui-monospace, Menlo, monospace; } .ds-header { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:20px 24px; background:var(--ground); font-family:var(--font-sans); } .ds-brand { display:inline-flex; align-items:center; gap:12px; color:var(--ink); text-decoration:none; } .ds-logo { width:36px; height:36px; border-radius:50%; background:#257DEC; } .ds-brand-text { display:flex; flex-direction:column; gap:3px; line-height:1; } .ds-brand-name { font-size:1.125rem; font-weight:650; font-stretch:125%; letter-spacing:-.01em; } .ds-brand-by { font-size:.75rem; color:var(--ink-2); } .ds-nav { display:flex; align-items:center; gap:8px; } .ds-nav-link { padding:10px 12px; border-radius:8px; color:var(--ink); font-size:.9375rem; font-weight:500; text-decoration:none; transition:background-color .2s var(--ease-out); } .ds-nav-link:hover { background:var(--card); } .ds-nav-link:focus-visible, .ds-nav-demo:focus-visible { outline:3px solid var(--ink); outline-offset:3px; } .ds-nav-demo { display:inline-flex; align-items:center; min-height:40px; padding:0 16px; border-radius:10px; background:var(--blue); color:#fff; font-size:.9375rem; font-weight:650; text-decoration:none; transition:background-color .2s var(--ease-out); } .ds-nav-demo:hover { background:var(--blue-deep); }"
+    },
+    {
+      "name": "Blue Ticket with Stub",
+      "kind": "card",
+      "refersTo": "ticket-blue",
+      "description": "Signature container: blue print with guilloche, a lighter stub behind a notched vertical perforation.",
+      "html": "<div class=\"ds-ground\"><section class=\"ds-ticket-blue\"><div class=\"ds-main\"><h2 class=\"ds-headline\">Fragen? Schreib mir.</h2><p class=\"ds-lead\">Ich zeige dir Eintrittli gern, helfe dir beim Einrichten oder betreibe es für dich.</p></div><a class=\"ds-stub ds-perf-v\" href=\"#\"><span class=\"ds-stub-title\">Stadtlauf 2026</span><span class=\"ds-stub-text\">Scann den Code und melde dich in der Demo an.</span></a></section></div>",
+      "css": ":host, :root { --ground:#EEF2F7; --card:#FFFFFF; --paper-tint:#F6F8FB; --ink:#0E1726; --ink-2:#44546A; --line:#DCE3EC; --blue:#1A63C6; --blue-stub:#1F6FD3; --blue-stub-hover:#1C67C6; --blue-deep:#0B3B82; --on-blue:#FFFFFF; --radius:16px; --notch:12px; --ease-out:cubic-bezier(0.16, 1, 0.3, 1); --font-sans:'Mona Sans', ui-sans-serif, system-ui, sans-serif; --font-mono:'Martian Mono', ui-monospace, Menlo, monospace; } .ds-ground { padding:32px; background:var(--ground); } .ds-ticket-blue { --perf-color:rgba(255,255,255,.72); display:grid; grid-template-columns:minmax(0,1fr) 240px; border-radius:var(--radius); background-color:var(--blue); background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='14'%3E%3Cpath d='M0 7C14.7 0 29.3 0 44 7s29.3 7 44 0' fill='none' stroke='%23fff' stroke-opacity='.07'/%3E%3C/svg%3E\"); color:#fff; font-family:var(--font-sans); } .ds-main { padding:40px; } .ds-headline { margin:0; font-size:2.5rem; font-weight:700; font-stretch:125%; line-height:1.02; letter-spacing:-.03em; } .ds-lead { margin:16px 0 0; font-size:1.125rem; line-height:1.55; } .ds-stub { display:flex; flex-direction:column; justify-content:center; gap:6px; padding:40px; background:var(--blue-stub); color:#fff; text-decoration:none; border-radius:0 var(--radius) var(--radius) 0; transition:background-color .25s var(--ease-out); } .ds-stub:hover { background:var(--blue-stub-hover); } .ds-stub:focus-visible { outline:3px solid #fff; outline-offset:3px; } .ds-stub-title { font-size:1.25rem; font-weight:700; font-stretch:112%; } .ds-stub-text { font-size:1.125rem; line-height:1.4; } .ds-perf-v { position:relative; } .ds-perf-v::before, .ds-perf-v::after { content:''; position:absolute; pointer-events:none; } .ds-perf-v::before { top:calc(var(--notch) + 6px); bottom:calc(var(--notch) + 6px); left:-1px; width:2px; background:repeating-linear-gradient(to bottom, var(--perf-color) 0 7px, transparent 7px 13px); } .ds-perf-v::after { top:calc(var(--notch) * -1); bottom:calc(var(--notch) * -1); left:calc(var(--notch) * -1); width:calc(var(--notch) * 2); background:radial-gradient(circle, var(--ground) calc(var(--notch) - .5px), transparent var(--notch)) top / calc(var(--notch) * 2) calc(var(--notch) * 2) no-repeat, radial-gradient(circle, var(--ground) calc(var(--notch) - .5px), transparent var(--notch)) bottom / calc(var(--notch) * 2) calc(var(--notch) * 2) no-repeat; }"
+    },
+    {
+      "name": "Coupon Strip",
+      "kind": "card",
+      "refersTo": "ticket",
+      "description": "White coupons joined edge to edge; each join is a notched horizontal perforation; ends rounded only.",
+      "html": "<div class=\"ds-ground\"><ol class=\"ds-strip\"><li class=\"ds-coupon\"><span class=\"ds-num\">1</span><h3 class=\"ds-title\">Formular und Anlass anlegen</h3><p class=\"ds-body\">Leg fest, welche Angaben du brauchst.</p></li><li class=\"ds-coupon ds-perf-h\"><span class=\"ds-num\">2</span><h3 class=\"ds-title\">QR-Code teilen</h3><p class=\"ds-body\">Häng ihn auf oder verschick ihn.</p></li></ol></div>",
+      "css": ":host, :root { --ground:#EEF2F7; --card:#FFFFFF; --paper-tint:#F6F8FB; --ink:#0E1726; --ink-2:#44546A; --line:#DCE3EC; --blue:#1A63C6; --blue-stub:#1F6FD3; --blue-stub-hover:#1C67C6; --blue-deep:#0B3B82; --on-blue:#FFFFFF; --radius:16px; --notch:12px; --ease-out:cubic-bezier(0.16, 1, 0.3, 1); --font-sans:'Mona Sans', ui-sans-serif, system-ui, sans-serif; --font-mono:'Martian Mono', ui-monospace, Menlo, monospace; } .ds-ground { --perf-color:rgba(14,23,38,.32); padding:32px; background:var(--ground); font-family:var(--font-sans); } .ds-strip { margin:0; padding:0; list-style:none; } .ds-coupon { position:relative; padding:32px 40px; background:var(--card); color:var(--ink); } .ds-coupon:first-child { border-radius:16px 16px 0 0; } .ds-coupon:last-child { border-radius:0 0 16px 16px; } .ds-num { display:block; font-family:var(--font-mono); font-size:2.75rem; font-weight:500; line-height:1; color:var(--blue); } .ds-title { margin:20px 0 10px; font-size:1.375rem; font-weight:700; font-stretch:112%; line-height:1.2; letter-spacing:-.01em; } .ds-body { margin:0; color:var(--ink-2); line-height:1.6; } .ds-perf-h::before, .ds-perf-h::after { content:''; position:absolute; pointer-events:none; } .ds-perf-h::before { top:-1px; left:calc(var(--notch) + 6px); right:calc(var(--notch) + 6px); height:2px; background:repeating-linear-gradient(to right, var(--perf-color) 0 7px, transparent 7px 13px); } .ds-perf-h::after { top:calc(var(--notch) * -1); left:calc(var(--notch) * -1); right:calc(var(--notch) * -1); height:calc(var(--notch) * 2); background:radial-gradient(circle, var(--ground) calc(var(--notch) - .5px), transparent var(--notch)) left / calc(var(--notch) * 2) calc(var(--notch) * 2) no-repeat, radial-gradient(circle, var(--ground) calc(var(--notch) - .5px), transparent var(--notch)) right / calc(var(--notch) * 2) calc(var(--notch) * 2) no-repeat; }"
+    },
+    {
+      "name": "Stamp",
+      "kind": "custom",
+      "refersTo": "stamp",
+      "description": "Rubber-stamp mark on a stub; settles in once after load, static under reduced motion.",
+      "html": "<div style=\"padding:40px;background:#1F6FD3;display:flex;justify-content:center\"><span class=\"ds-stamp\">Anmeldung offen</span></div>",
+      "css": ":host, :root { --ground:#EEF2F7; --card:#FFFFFF; --paper-tint:#F6F8FB; --ink:#0E1726; --ink-2:#44546A; --line:#DCE3EC; --blue:#1A63C6; --blue-stub:#1F6FD3; --blue-stub-hover:#1C67C6; --blue-deep:#0B3B82; --on-blue:#FFFFFF; --radius:16px; --notch:12px; --ease-out:cubic-bezier(0.16, 1, 0.3, 1); --font-sans:'Mona Sans', ui-sans-serif, system-ui, sans-serif; --font-mono:'Martian Mono', ui-monospace, Menlo, monospace; } .ds-stamp { display:inline-block; padding:6px 10px; border:2px solid #fff; border-radius:6px; outline:1px solid #fff; outline-offset:2px; background:var(--blue-deep); color:#fff; font-family:var(--font-mono); font-size:.6875rem; font-weight:500; letter-spacing:.1em; text-transform:uppercase; white-space:nowrap; transform:rotate(-8deg); } @media (prefers-reduced-motion: no-preference) { .ds-stamp { animation:ds-stamp-down .55s var(--ease-out) .5s backwards; } } @keyframes ds-stamp-down { from { opacity:0; transform:rotate(-14deg) scale(1.7); filter:blur(2px); } 60% { opacity:1; filter:blur(0); } to { transform:rotate(-8deg) scale(1); } }"
+    },
+    {
+      "name": "Left-Out Stub",
+      "kind": "custom",
+      "refersTo": "ticket-stub-paper",
+      "description": "Paper Tint stub listing what is deliberately left out, struck through in ticket blue.",
+      "html": "<div class=\"ds-stub\"><h3 class=\"ds-h\">Bewusst weggelassen</h3><ul class=\"ds-list\"><li><s>Bezahlung</s></li><li><s>Ticketverkauf</s></li><li><s>Konto für Teilnehmer</s></li></ul></div>",
+      "css": ":host, :root { --ground:#EEF2F7; --card:#FFFFFF; --paper-tint:#F6F8FB; --ink:#0E1726; --ink-2:#44546A; --line:#DCE3EC; --blue:#1A63C6; --blue-stub:#1F6FD3; --blue-stub-hover:#1C67C6; --blue-deep:#0B3B82; --on-blue:#FFFFFF; --radius:16px; --notch:12px; --ease-out:cubic-bezier(0.16, 1, 0.3, 1); --font-sans:'Mona Sans', ui-sans-serif, system-ui, sans-serif; --font-mono:'Martian Mono', ui-monospace, Menlo, monospace; } .ds-stub { padding:44px 40px; background:var(--paper-tint); border-radius:16px; font-family:var(--font-sans); color:var(--ink); } .ds-h { margin:0 0 16px; font-size:1.0625rem; font-weight:700; } .ds-list { margin:0; padding:0; list-style:none; } .ds-list li { padding:4px 0; color:var(--ink-2); } .ds-list s { text-decoration-thickness:2px; text-decoration-color:var(--blue); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Admission Ticket on the Counter",
+    "overview": "**Creative North Star: \"The Admission Ticket on the Counter\"**\n\nEvery surface is a coupon of card stock lying on a pale counter-grey ground. A page is one ticket or a strip of tickets torn from the same roll: white coupons for reading, ticket-blue coupons for the moments that ask something of the visitor (the opening ticket, the closing contact ticket, the 404). Each ticket has a main part and a narrower stub, and the two are separated by a perforation with half-circle notches cut out of the outline. That cut is the only ornament the system owns.\n\nThe world is printed, not lit. Two inks (near-black ink and ticket blue) on white stock, a faint guilloche security print on the blue, Martian Mono where a real ticket would carry machine-printed codes, and one rubber stamp. Nothing floats: there are no shadows, no glass, no glow and no colour gradients. Depth is the contrast between white stock and grey ground, and the notches, which are holes punched in the ground colour.\n\nMona Sans carries everything else, using its width axis as the hierarchy: expanded (125) for display, semi-expanded (112) for titles, normal width for reading. Density is calm and generous, with large coupons and long gutters between sections.",
+    "keyCharacteristics": [
+      "Tickets and strips of coupons as the only containers; main part plus stub.",
+      "Perforation (dashed rule plus notches) only where two coupons meet.",
+      "Two inks on card stock; blue is printed as whole coupons, not as tints.",
+      "Mona Sans width axis for hierarchy; Martian Mono for printed codes only.",
+      "Flat: no box-shadows anywhere.",
+      "One authored motion moment: the stamp settling onto the stub."
+    ],
+    "rules": [
+      {
+        "name": "The Two Inks Rule",
+        "body": "Type and marks are printed in ink or in ticket blue on white, or in white on ticket blue. No third hue, no colour gradients, no tinted blue washes behind text. The only light-blue value is the white button's hover (#E3EEFD).",
+        "section": "colors"
+      },
+      {
+        "name": "The White-on-Blue Floor Rule",
+        "body": "White text sits only on Ticket Print Blue, Stub Blue, Stub Pressed Blue or Deep Ticket Blue. Logo Blue stays a brand accent; if it ever carries type, the type is large display only.",
+        "section": "colors"
+      },
+      {
+        "name": "The Width Axis Rule",
+        "body": "Hierarchy is carried by width before size: display and headlines at wdth 125, titles at 112, everything read at 100. Weight stays at 700 for headings, 650 for buttons and brand, 500 for labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed Matter Rule",
+        "body": "Martian Mono sets codes, dates, serials, step numbers and stamps, nothing else. It never sets headings, body copy, buttons or navigation.",
+        "section": "typography"
+      },
+      {
+        "name": "The Counter-Flat Rule",
+        "body": "Coupons lie on the counter; they never hover above it. No drop shadows, no glow, no glass or backdrop blur. Hover changes colour, never elevation.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Real Cut Rule",
+        "body": "A perforation only ever marks a real boundary between two coupons: main part and stub, or one coupon and the next in a strip. Never as a section divider, never on a lone card, never as decoration on the ground.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** build every content block as a ticket or a strip of coupons on the counter-grey ground, with a main part and a stub.",
+      "**Do** separate a ticket's coupons with the perforation: 2px dashes (7px on, 6px off) plus 12px ground-coloured notches where the cut meets the outline.",
+      "**Do** round only a strip's outer ends (16px) and keep the joins between coupons square.",
+      "**Do** set white text only on Ticket Print Blue (#1A63C6), Stub Blue (#1F6FD3) or darker.",
+      "**Do** use Mona Sans at wdth 125 for display and headlines, 112 for titles, normal width for reading.",
+      "**Do** keep Martian Mono to codes, dates, serials, step numbers and stamps.",
+      "**Do** put the Light button first and the Outline Light button second on a blue ticket.",
+      "**Do** make hover a colour change (0.2s ease-out), with at most a 3px arrow nudge.",
+      "**Do** keep a single authored motion per page, and make it static under reduced motion."
+    ],
+    "donts": [
+      "**Don't** use a perforation anywhere except at a real boundary between two coupons.",
+      "**Don't** add box-shadows, glow, glass or backdrop blur; coupons lie flat on the counter.",
+      "**Don't** fill or tint anything with a colour gradient. CSS gradients may only draw the perforation's dashes and notches.",
+      "**Don't** introduce a third hue or tinted blue panels behind text.",
+      "**Don't** set white body text on Logo Blue (#257DEC); it reaches only 4.0:1.",
+      "**Don't** set headings, buttons or navigation in Martian Mono.",
+      "**Don't** put the guilloche on white coupons or the ground."
+    ]
+  }
+}

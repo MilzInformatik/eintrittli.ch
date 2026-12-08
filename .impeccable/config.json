@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "mona sans",
+        "createdAt": "2026-12-08T13:40:29.748Z",
+        "reason": "agent decision: Mona Sans (Expanded) is the incumbent display face, listed as an existing brand asset in PRODUCT.md; kept for brand continuity, now used as a variable font with the width axis"
+      }
+    ]
+  }
+}
