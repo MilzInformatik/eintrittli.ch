@@ -190,7 +190,7 @@ Mona Sans carries everything else, using its width axis as the hierarchy: expand
 A cool counter-grey ground, white card stock, one near-black ink and a family of ticket blues tuned so white type passes AA.
 
 ### Primary
-- **Ticket Print Blue** (`blue`): the full-bleed colour of blue tickets (hero, contact, 404), the header's Demo button, link colour on white (aliased in code as `--blue-text`), step numerals, and the strike-through on "Bewusst weggelassen". White text on it is 5.8:1. Also the browser `theme-color`.
+- **Ticket Print Blue** (`blue`): the full-bleed colour of blue tickets (hero, contact, 404), the header's Demo ticket, the nav links' hover rule, link colour on white (aliased in code as `--blue-text`), step numerals, and the strike-through on "Bewusst weggelassen". White text on it is 5.8:1. Also the browser `theme-color`.
 - **Stub Blue** (`blue-stub`): the stub of a blue ticket, one step lighter than the print so the two parts read as separate coupons of the same ticket. White text 4.9:1. Darkens to **Stub Pressed Blue** (`blue-stub-hover`) when the stub is a link.
 - **Deep Ticket Blue** (`blue-deep`): button text on the white button, the blue button's hover, and the stamp's fill. White text 10.7:1.
 - **Logo Blue** (`blue-brand`): the logo's own blue, kept as a binding brand value. In the build it appears only as the text-selection highlight. White on it is 4.0:1, so it never carries white body text.
@@ -243,7 +243,7 @@ A single centred column, max 1200px, with a fluid gutter (clamp(16px, 4vw, 40px)
 
 Every ticket is a two-column grid: a flexible main part and a fixed-width stub (280–360px; the steps strip puts the 360px text stub first and the screenshot second, narrowing to 300px below 1080px). Coupon padding is generous: 40–44px inside stubs and steps, clamp(40px, 6vw, 80px) vertical and clamp(28px, 6vw, 80px) horizontal in a hero ticket. The hero ticket is at least min(620px, 100svh − 120px) tall.
 
-Below 860px every ticket stacks: the stub drops beneath the main part and its vertical perforation turns into a horizontal one, the hero stub becomes a row (small QR, title, tap link) and is the tap target to the demo, and padding tightens to 28–32px. Steps screenshots crop to a per-step aspect ratio and focal point. Below 720px the nav links hide and only the Demo button remains in the header.
+Below 860px every ticket stacks: the stub drops beneath the main part and its vertical perforation turns into a horizontal one, the hero stub becomes a row (small QR, title, tap link) and is the tap target to the demo, and padding tightens to 28–32px. Steps screenshots crop to a per-step aspect ratio and focal point. Below 720px the nav links hide and only the Demo ticket remains in the header.
 
 Spacing steps in use: 8, 12, 16, 24, 28 and 40px, with 6px and 20px for tight label and title stacks.
 
@@ -270,7 +270,6 @@ Solid, confident and squarish; colour shifts only.
 - **Shape:** gently rounded (10px), 52px tall, 24px side padding, 2px border slot, label at 650 weight.
 - **Light (on blue tickets):** Card Stock fill, Deep Ticket Blue label; hover to a pale blue (#E3EEFD). The primary action on every blue ticket.
 - **Outline Light (on blue tickets):** transparent with a white 85% border and white label; hover brings the border to full white over a 12% white wash. The secondary action beside a Light button.
-- **Blue (on light ground):** Ticket Print Blue fill, white label; hover to Deep Ticket Blue. Used small (40px tall, 16px padding, 0.9375rem) for the header's Demo button.
 - **Icons:** inline 18px stroke SVGs. A trailing arrow nudges 3px right on hover; a leading icon (mail) stays still.
 - **Motion:** background, border and colour transition 0.2s on the ease-out curve.
 
@@ -288,9 +287,10 @@ Solid, confident and squarish; colour shifts only.
 - **Guilloche:** two very faint white wave lines (7% and 5% opacity) tiled over the blue print, the security print of a real ticket. Blue tickets only.
 
 ### Navigation
-- **Header:** logo (36px) plus a two-line brand lockup (name at 650 weight, wdth 125; "von Milz Informatik" at 0.75rem in Ink Second), nav links on the right, then the small blue Demo button. No bar, no background: it sits on the ground.
-- **Links:** Label style in Ink, 10px 12px padding, 8px radius, white card fill on hover.
-- **Mobile:** links hide below 720px; the Demo button stays.
+- **Header:** logo (36px) plus a two-line brand lockup (name at 650 weight, wdth 125; "von Milz Informatik" at 0.75rem in Ink Second), nav links on the right, then the Demo ticket. No bar, no background: it sits on the ground.
+- **Links:** Label style in Ink, no box, 24px apart. On hover and keyboard focus the text turns Ticket Print Blue and a 2px Ticket Print Blue rule draws in under the word from the left (0.35s ease-out; instant under reduced motion).
+- **Demo ticket:** the header's one action is a small admission ticket, not a generic button. 44px tall, Ticket Print Blue, 8px radius, with a 6px half-circle notch cut out of each side (a CSS mask, so the ground shows through). A label ("Demo", 0.9375rem, 650) and a stub holding an up-right arrow, separated by a short 1.5px dashed perforation. Hover: fill to Deep Ticket Blue and the arrow nudges 2px out. Press: the ticket drops 1px. Opens the demo in a new tab, announced to screen readers.
+- **Mobile:** links hide below 720px; the Demo ticket stays.
 - **Footer:** owner line and an underlined link row on the ground, 0.875rem in Ink Second.
 
 ### Ticket with Stub (signature)

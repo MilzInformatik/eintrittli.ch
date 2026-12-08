@@ -316,11 +316,6 @@ a {
   transition: background-color 0.2s var(--ease-out), border-color 0.2s var(--ease-out), color 0.2s var(--ease-out);
 }
 
-.btn-small {
-  min-height: 40px;
-  padding: 0 16px;
-  font-size: 0.9375rem;
-}
 
 .btn-light {
   background: #fff;
@@ -341,14 +336,7 @@ a {
   background: rgba(255, 255, 255, 0.12);
 }
 
-.btn-blue {
-  background: var(--blue);
-  color: #fff;
-}
 
-.btn-blue:hover {
-  background: var(--blue-deep);
-}
 
 .btn-icon {
   flex: none;
