@@ -1,5 +1,5 @@
 ---
 layout: home
-title: Eintrittli – Anlass-Registrierung. Einfach gemacht.
+title: Eintrittli – Anmeldungen für Anlässe per QR-Code
 titleTemplate: false
 ---

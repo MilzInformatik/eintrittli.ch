@@ -218,7 +218,7 @@ const leftOut = ['Bezahlung', 'Ticketverkauf', 'Konto für Teilnehmer', 'App zum
 .hero-lead {
   margin: 28px 0 0;
   max-width: 34rem;
-  font-size: clamp(1.0625rem, 1.4vw, 1.25rem);
+  font-size: 1.125rem;
   line-height: 1.55;
 }
 
@@ -333,7 +333,7 @@ const leftOut = ['Bezahlung', 'Ticketverkauf', 'Konto für Teilnehmer', 'App zum
 }
 
 .hero-stub-title {
-  font-size: 1.25rem;
+  font-size: 1.375rem;
   font-weight: 700;
   font-stretch: 112%;
 }
@@ -553,8 +553,10 @@ const leftOut = ['Bezahlung', 'Ticketverkauf', 'Konto für Teilnehmer', 'App zum
 
 .contact-stub-title {
   margin: 0 0 10px;
-  font-size: 1.1875rem;
+  font-size: 1.375rem;
   font-weight: 700;
+  font-stretch: 112%;
+  line-height: 1.2;
 }
 
 .contact-stub-text {
@@ -616,7 +618,7 @@ const leftOut = ['Bezahlung', 'Ticketverkauf', 'Konto für Teilnehmer', 'App zum
   .stamp {
     bottom: -16px;
     padding: 3px 6px;
-    font-size: 0.5625rem;
+    font-size: 0.6875rem;
     border-width: 1.5px;
   }
 

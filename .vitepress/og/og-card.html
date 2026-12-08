@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<!--
+  Source of public/og-image.png (social preview, 1200 x 630).
+  Regenerate: serve it over HTTP next to the site's fonts (for example copy it into
+  .vitepress/dist with "../../public/" replaced by "/" and run `npm run docs:preview`),
+  screenshot it at 1200 x 630 and save the PNG as public/og-image.png.
+  Web fonts are not applied from file:// URLs, so render it over HTTP.
+-->
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<link rel="preload" href="../../public/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="../../public/fonts/martian-mono-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<style>
+  @font-face {
+    font-family: "Mona Sans";
+    font-weight: 200 900;
+    font-stretch: 75% 125%;
+    font-style: normal;
+    font-display: swap;
+    src: url("../../public/fonts/mona-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: "Martian Mono";
+    font-weight: 100 800;
+    font-style: normal;
+    font-display: swap;
+    src: url("../../public/fonts/martian-mono-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  * { box-sizing: border-box; margin: 0; }
+
+  html, body {
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+  }
+
+  body {
+    padding: 40px;
+    background: #EEF2F7;
+    font-family: "Mona Sans", sans-serif;
+    color: #fff;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .ticket {
+    display: grid;
+    grid-template-columns: 1fr 330px;
+    height: 100%;
+    border-radius: 16px;
+    background-color: #1A63C6;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='14'%3E%3Cpath d='M0 7C14.7 0 29.3 0 44 7s29.3 7 44 0' fill='none' stroke='%23fff' stroke-opacity='.07'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='14'%3E%3Cpath d='M0 3c17.3 8 34.7 8 52 0s34.7-8 52 0' fill='none' stroke='%23fff' stroke-opacity='.05'/%3E%3C/svg%3E");
+  }
+
+  .main {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 52px 56px 50px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 30px;
+    font-weight: 700;
+    font-stretch: 125%;
+    letter-spacing: -0.01em;
+  }
+
+  .brand img {
+    width: 56px;
+    height: 56px;
+  }
+
+  h1 {
+    font-size: 84px;
+    font-weight: 700;
+    font-stretch: 125%;
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+  }
+
+  .lead {
+    max-width: 640px;
+    font-size: 26px;
+    line-height: 1.4;
+  }
+
+  .stub {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 0 16px 16px 0;
+    background: #1F6FD3;
+  }
+
+  /* perforation + notches */
+  .stub::before {
+    content: "";
+    position: absolute;
+    top: 30px;
+    bottom: 30px;
+    left: -1.5px;
+    width: 3px;
+    background: repeating-linear-gradient(to bottom, rgba(255,255,255,.75) 0 10px, transparent 10px 18px);
+  }
+
+  .notch {
+    position: absolute;
+    left: -18px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #EEF2F7;
+  }
+
+  .notch.top { top: -18px; }
+  .notch.bottom { bottom: -18px; }
+
+  .qr {
+    position: relative;
+    padding: 16px;
+    border-radius: 12px;
+    background: #fff;
+    margin-bottom: 44px;
+  }
+
+  .qr img {
+    display: block;
+    width: 176px;
+    height: 176px;
+  }
+
+  .stamp {
+    position: absolute;
+    left: 50%;
+    bottom: -24px;
+    padding: 8px 14px;
+    border: 2px solid #fff;
+    border-radius: 6px;
+    outline: 1px solid #fff;
+    outline-offset: 3px;
+    background: #0B3B82;
+    font-family: "Martian Mono", monospace;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transform: translateX(-50%) rotate(-8deg);
+  }
+
+  .stub-title {
+    font-size: 28px;
+    font-weight: 700;
+    font-stretch: 112%;
+  }
+
+  .url {
+    font-size: 22px;
+  }
+</style>
+</head>
+<body>
+  <div class="ticket">
+    <div class="main">
+      <div class="brand">
+        <img src="../../public/logo.png" alt="">
+        Eintrittli
+      </div>
+      <h1>Anmeldungen<br>per QR-Code.</h1>
+      <p class="lead">Für Vereine, Schulen und alle, die einen Anlass organisieren. Ohne App, ohne Konto.</p>
+    </div>
+    <div class="stub">
+      <span class="notch top"></span>
+      <span class="notch bottom"></span>
+      <div class="qr">
+        <img src="../../public/demo-qr.svg" alt="">
+        <span class="stamp">Anmeldung offen</span>
+      </div>
+      <p class="stub-title">Demo ausprobieren</p>
+      <p class="url">eintrittli.ch</p>
+    </div>
+  </div>
+</body>
+</html>

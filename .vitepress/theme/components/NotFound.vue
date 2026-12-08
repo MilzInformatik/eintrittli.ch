@@ -32,7 +32,7 @@ import { withBase } from 'vitepress'
 .not-found-title {
   margin: 0;
   max-width: 14ch;
-  font-size: clamp(2rem, 4.6vw, 3.5rem);
+  font-size: clamp(2rem, 4vw, 3.25rem);
   font-weight: 700;
   font-stretch: 125%;
   line-height: 1.02;
@@ -57,7 +57,7 @@ import { withBase } from 'vitepress'
 .not-found-code {
   grid-area: 1 / 1;
   font-family: var(--font-mono);
-  font-size: 4rem;
+  font-size: 2.75rem;
   font-weight: 500;
   line-height: 1;
 }
@@ -71,7 +71,7 @@ import { withBase } from 'vitepress'
   outline-offset: 2px;
   background: var(--blue-deep);
   font-family: var(--font-mono);
-  font-size: 0.875rem;
+  font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;

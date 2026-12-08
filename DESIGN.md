@@ -63,6 +63,14 @@ typography:
     fontFamily: "Mona Sans, ui-sans-serif, system-ui, sans-serif"
     fontSize: "0.9375rem"
     fontWeight: 500
+  small:
+    fontFamily: "Mona Sans, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "0.875rem"
+    fontWeight: 400
+  caption:
+    fontFamily: "Mona Sans, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "0.75rem"
+    fontWeight: 400
   button:
     fontFamily: "Mona Sans, ui-sans-serif, system-ui, sans-serif"
     fontSize: "1rem"
@@ -212,15 +220,17 @@ A cool counter-grey ground, white card stock, one near-black ink and a family of
 
 ### Hierarchy
 - **Display** (700, wdth 125, clamp(2.5rem, 6.2vw, 5rem), line-height 0.98, -0.035em): the hero ticket headline, max 12ch.
-- **Headline** (700, wdth 125, clamp(2rem, 4vw, 3.25rem), 1.02, -0.03em): the headline of a secondary blue ticket (contact, 404 at up to 3.5rem) and the legal page h1.
+- **Headline** (700, wdth 125, clamp(2rem, 4vw, 3.25rem), 1.02, -0.03em): the headline of a secondary blue ticket (contact, 404) and the legal page h1.
 - **Section** (700, wdth 125, clamp(1.75rem, 3.2vw, 2.5rem), 1.1, -0.025em): section titles set on the ground, above a ticket or strip.
-- **Title** (700, wdth 112, 1.375rem, 1.2, -0.01em): coupon titles in the steps strip. Stub titles use the same width at 1.25rem; legal h2 at 1.3125rem.
+- **Title** (700, wdth 112, 1.375rem, 1.2, -0.01em): coupon titles in the steps strip, stub titles on blue tickets, and the legal page h2.
 - **Title Small** (700, normal width, 1.0625rem): feature names and stub headings inside white tickets.
-- **Lead** (400, 1.125rem, 1.55): copy on blue tickets; the hero lead scales clamp(1.0625rem, 1.4vw, 1.25rem). Max about 30–34rem.
+- **Lead** (400, 1.125rem, 1.55): copy on blue tickets, including the hero lead. Max about 30–34rem.
 - **Body** (400, 1rem, 1.6): reading text, in Ink Second inside coupons. Legal prose max 44rem.
-- **Label** (500, 0.9375rem): nav links; the footer runs at 0.875rem.
-- **Mono Numeral** (Martian Mono 500, 2.75rem, 1): step numbers, in Ticket Print Blue. The 404 code uses 4rem.
-- **Mono Label** (Martian Mono 500, 0.6875rem, 0.1–0.14em, uppercase): the stub serial (set vertically along the stub edge) and stamp text.
+- **Label** (500, 0.9375rem): nav links.
+- **Small** (400, 0.875rem): the footer and short notes such as the demo test-data hint on the stub.
+- **Caption** (400, 0.75rem): the "von Milz Informatik" line under the brand name.
+- **Mono Numeral** (Martian Mono 500, 2.75rem, 1): step numbers in Ticket Print Blue, and the 404 code.
+- **Mono Label** (Martian Mono 500, 0.6875rem, 0.1–0.14em, uppercase): the stub serial (set vertically along the stub edge) and stamp text, on every viewport.
 
 ### Named Rules
 **The Width Axis Rule.** Hierarchy is carried by width before size: display and headlines at wdth 125, titles at 112, everything read at 100. Weight stays at 700 for headings, 650 for buttons and brand, 500 for labels.
