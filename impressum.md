@@ -43,7 +43,7 @@ Die Software Eintrittli selbst ist Open Source und wird unter der [MIT-Lizenz](h
 
 ## Datenschutz
 
-Informationen zur Bearbeitung von Personendaten beim Besuch dieser Website finden Sie in unserer [Datenschutzerklärung](/datenschutz).
+Informationen zur Bearbeitung von Personendaten auf dieser Website und in den von uns betriebenen Eintrittli-Installationen finden Sie in unserer [Datenschutzerklärung](/datenschutz).
 
 ## Anwendbares Recht
 
